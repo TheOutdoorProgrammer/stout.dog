@@ -30,6 +30,12 @@ vaccines:
     - name: Influenza Bivalent 1-Year Vaccine
       expiration: 2025-09-09
 records:
+    - date: 2026-12-09
+      description: Vaccination Certificate
+      path: 2026-12-09-vaccination-certificate.pdf
+    - date: 2026-12-09
+      description: Vet Invoice
+      path: 2026-12-09-invoice.pdf
     - date: 2025-05-01
       description: Medical Summary
       path: med_summary.pdf
@@ -38,5 +44,5 @@ records:
       path: bill_of_sale.pdf
 ---
 Jupiter is very friendly, but he loves to bark.
-He will bark and jump, but he will <b>not</b> bite. I promise. 
+He will bark and jump, but he will **not** bite. I promise.
 Hes just very excited and kinda dumb.
