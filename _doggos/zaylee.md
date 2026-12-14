@@ -30,6 +30,12 @@ vaccines:
     - name: Influenza Bivalent 1-Year Vaccine
       expiration: 2025-09-09
 records:
+    - date: 2026-12-09
+      description: Vaccination Certificate
+      path: 2026-12-09-vaccination-certificate.pdf
+    - date: 2026-12-09
+      description: Vet Invoice
+      path: 2026-12-09-invoice.pdf
     - date: 2025-05-01
       description: Medical Summary
       path: med_summary.pdf

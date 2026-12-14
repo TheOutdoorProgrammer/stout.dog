@@ -29,6 +29,12 @@ vaccines:
     - name: Bordetella
       expiration: 2026-05-12
 records:
+    - date: 2026-12-09
+      description: Vaccination Certificate
+      path: 2026-12-09-vaccination-certificate.pdf
+    - date: 2026-12-09
+      description: Vet Invoice
+      path: 2026-12-09-invoice.pdf
     - date: 2025-04-26
       description: Vet visit
       path: vet_visit_04_2025.pdf
