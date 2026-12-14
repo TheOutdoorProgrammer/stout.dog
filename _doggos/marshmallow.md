@@ -5,7 +5,7 @@ breed: Golden Retriever
 birthday: 2024-07-19
 male: false
 sterilized: true
-weight: 34.20
+weight: 53.70
 assets: /assets/records/marshmallow
 microchip:
   company: Homeagain
@@ -21,13 +21,15 @@ images:
     - src: mm_2.jpg
       alt: Marshmallows Body
 vaccines:
-    - name: Rabies Vaccine 1 Year
-      expiration: 2026-05-12
-      more_info: tag 29362-25
-    - name: DA2PP
-      expiration: 2026-05-12
-    - name: Bordetella
-      expiration: 2026-05-12
+    - name: Rabies Vaccine 3 Year
+      expiration: 2029-12-08
+      more_info: tag 24346
+    - name: DHLPP Annual
+      expiration: 2027-12-09
+    - name: Canine Bordetella Oral 1 Year
+      expiration: 2027-12-09
+    - name: Influenza Bivalent 1-Year Vaccine
+      expiration: 2027-12-09
 records:
     - date: 2026-12-09
       description: Vaccination Certificate
