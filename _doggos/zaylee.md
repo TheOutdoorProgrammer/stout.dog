@@ -5,7 +5,7 @@ breed: Shetland Sheepdog
 birthday: 2014-06-29
 male: false
 sterilized: true
-weight: 28.90
+weight: 24.20
 assets: /assets/records/zaylee
 microchip:
   company: Petkey
@@ -23,12 +23,12 @@ images:
 vaccines:
     - name: Rabies Vaccine 3 Year
       expiration: 2027-09-09
-    - name: DA2PP + Lepto4 1 Year
-      expiration: 2025-09-09
+    - name: DHLPP Annual
+      expiration: 2027-12-09
     - name: Canine Bordetella Oral 1 Year
-      expiration: 2025-09-09
+      expiration: 2027-12-09
     - name: Influenza Bivalent 1-Year Vaccine
-      expiration: 2025-09-09
+      expiration: 2027-12-09
 records:
     - date: 2026-12-09
       description: Vaccination Certificate
